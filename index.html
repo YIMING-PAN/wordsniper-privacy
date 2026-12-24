@@ -31,6 +31,7 @@ th { color: var(--quiet); font-size: 15px; }
 <ul>
   <li>You don't need an account.</li>
   <li>The daily word sends your player name and results to our server for the leaderboard.</li>
+  <li>The app tells us how it is used, such as which games you open. You can turn this off in the settings.</li>
   <li>Feedback is sent only when you press Send.</li>
   <li>Ads come from Google AdMob, which collects data of its own.</li>
   <li>We don't sell your data for money.</li>
@@ -43,6 +44,16 @@ th { color: var(--quiet); font-size: 15px; }
 <p>Other players can see your player name, the first 10 characters of your player ID, the number of shots and hints you used, and your time.</p>
 <h3>Words and questions in other games</h3>
 <p>Your guesses and Recon questions are sent to our server to be scored or answered. We may keep the words, questions and results for up to 30 days so that the same guess gets the same answer. We save them without your player ID or name. Please don't type personal information into a guess or question.</p>
+<h3>How you use the app</h3>
+<p>From version 1.1.4, the app sends our server a record of each visit when you leave it, so that we can see what works and what to improve. It contains:</p>
+<ul>
+  <li>your player ID and player name</li>
+  <li>when the visit started and ended</li>
+  <li>your app version, iOS version, device model, theme, and whether you have Premium</li>
+  <li>what you did, with times: the games and screens you opened, how games ended, hints, ads you watched, purchase steps, and errors. It never contains what you typed</li>
+  <li>your country, region and city, which our server works out from your IP address. It does not save the IP address itself</li>
+</ul>
+<p>You can turn this off in the app under Settings &gt; Privacy &gt; Share how you play. Visits that were not sent yet are then deleted from your device. Other players never see this information.</p>
 <h3>Feedback you send us</h3>
 <p>When you send feedback, we receive:</p>
 <ul>
@@ -50,14 +61,14 @@ th { color: var(--quiet); font-size: 15px; }
   <li>your email address, if you enter one</li>
   <li>up to three pictures, if you add them</li>
   <li>your player ID, app version, iOS version, device model and theme</li>
-  <li>with a bug report, recent activity: the last games you opened and how they ended, purchase steps, and errors, with their times. You can see this list and turn it off before you send. It never contains what you typed</li>
+  <li>with a bug report, recent activity: the last games and screens you opened, how games ended, purchase steps, and errors, with their times. You can see this list and turn it off before you send. It never contains what you typed</li>
 </ul>
 <p>We use this to fix problems, improve the game and reply to you. The app can only see the pictures you pick, and it removes their location data before sending them.</p>
 <h3>Technical data</h3>
-<p>Like any online service, our server receives your IP address when the app connects. We use it to limit abuse, and we don't save it with your games or feedback.</p>
+<p>Like any online service, our server receives your IP address when the app connects. We use it to limit abuse and to work out the approximate place described above. We don't save it with your visits, games or feedback.</p>
 <p>When our server has an error, it keeps a technical record of it for up to 7 days so that we can fix it. This record leaves out your player ID, your name and what you typed.</p>
 <h3>What stays on your device</h3>
-<p>Your settings, statistics, streaks, saved games and reminders stay on your device. So does the list of recent activity, unless you send it with a bug report. Apple handles purchases. We never see your payment details.</p>
+<p>Your settings, statistics, streaks, saved games and reminders stay on your device. So does the list of recent activity, except for what you send with a bug report or share as described under "How you use the app". Apple handles purchases. We never see your payment details.</p>
 <h2>Ads</h2>
 <p>Ads are shown by Google AdMob. Google may collect your device's advertising identifier, your approximate location (for example, from your IP address), the ads you see and tap, how you use the app, and crash and performance data. It uses this data to show and measure ads and to improve its services.</p>
 <p>With Premium, the app has no ads. From version 1.1.4, it also does not start Google's ad software. If you buy Premium while the app is open, this applies from the next time the app starts.</p>
@@ -69,7 +80,7 @@ th { color: var(--quiet); font-size: 15px; }
 <h2>Who handles data for us</h2>
 <ul>
   <li><strong>Cloudflare</strong> runs our server and stores the data described above.</li>
-  <li><strong>Anthropic</strong> provides the AI service that scores guesses, answers Recon questions and writes some hints and comments. It receives the words and questions, but not your player ID, name, email address or feedback.</li>
+  <li><strong>Anthropic</strong> provides the AI service that scores guesses, answers Recon questions and writes some hints and comments. It receives the words and questions, but not your player ID, name, email address, visits or feedback.</li>
   <li><strong>Google</strong> shows the ads, as described above.</li>
   <li><strong>Apple</strong> handles purchases and downloads.</li>
 </ul>
@@ -79,6 +90,7 @@ th { color: var(--quiet); font-size: 15px; }
 <table>
   <tr><th scope="col">Data</th><th scope="col">Kept for</th></tr>
   <tr><td>Pictures sent with feedback</td><td>90 days</td></tr>
+  <tr><td>Records of your visits to the app</td><td>90 days</td></tr>
   <tr><td>Feedback messages, email addresses and recent activity</td><td>Until we no longer need them, or you ask us to delete them</td></tr>
   <tr><td>Daily word results and player name</td><td>Until you ask us to delete them</td></tr>
   <tr><td>Words and questions saved without your player ID</td><td>Up to 30 days</td></tr>
@@ -88,7 +100,7 @@ th { color: var(--quiet); font-size: 15px; }
 <p>You can ask us for a copy of your data, or ask us to correct or delete it. Write to <a href="mailto:panyimingau2017@gmail.com">panyimingau2017@gmail.com</a> and include your player number, which starts with # and is shown in the app under Settings &gt; Player profile. Without it, we can't tell which data is yours.</p>
 <p>Deleting the app stops new data from being sent, but does not delete what our server already has.</p>
 <p>Depending on where you live, you may have more rights. These can include objecting to how your data is used, withdrawing your consent, opting out of the sharing of data for targeted ads, and complaining to your local privacy authority. We won't treat you differently for using your rights.</p>
-<p>If you are in the European Economic Area or the United Kingdom, we use your data to provide the game you ask for, for our legitimate interest in keeping it fair, safe and working well, and, for personalized ads, with your consent.</p>
+<p>If you are in the European Economic Area or the United Kingdom, we use your data to provide the game you ask for, for our legitimate interest in keeping it fair, safe and working well and in understanding how it is used, and, for personalized ads, with your consent.</p>
 <h2>Children</h2>
 <p>WordSniper is not directed at children under 13, and we don't knowingly collect personal information from them. If you believe a child has sent us personal information, write to us and we will delete it.</p>
 <h2>Security</h2>
